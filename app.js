@@ -26,7 +26,7 @@ else if(command==='list'){
     });
 }
 else if(command==='delete'){
-    const notes=loadnotes();
+    let notes=loadnotes();
     notes=notes.filter(note=>note!==input);
     savenotes(notes);
     console.log('Note deleted successfully!');
